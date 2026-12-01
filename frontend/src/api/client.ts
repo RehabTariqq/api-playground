@@ -14,7 +14,10 @@ import type {
   SavedRequest,
 } from '../types/api';
 
-const API_BASE = '/api';
+const RAW_API_URL = (import.meta.env.VITE_API_URL as string | undefined)?.trim();
+const API_BASE = RAW_API_URL
+  ? `${RAW_API_URL.replace(/\/+$/, '')}/api`
+  : '/api';
 
 async function requestJson<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${API_BASE}${path}`, {
