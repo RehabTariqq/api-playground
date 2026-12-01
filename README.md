@@ -2,6 +2,12 @@
 
 A full-featured, Postman-like API testing workspace built with **React 19, TypeScript, Vite, Tailwind CSS, Monaco Editor**, and a **FastAPI + HTTPX + SQLAlchemy + SQLite** backend featuring **SSRF and DNS rebinding protection**.
 
+## Purpose
+
+API Playground is a simple tool for testing APIs without needing to write code. It lets users send different types of HTTP requests, view responses, manage saved requests, and organize their API testing in one place.
+
+It is designed to make API testing easier, faster, and more organized for developers.
+
 ## Features
 
 - **Request Builder**:
