@@ -1,6 +1,6 @@
 # API Playground
 
-A full-featured, Postman-like API testing workspace built with **React 19, TypeScript, Vite, Tailwind CSS, Monaco Editor**, and a **FastAPI + HTTPX + SQLAlchemy + SQLite** backend featuring **SSRF and DNS rebinding protection**.
+A full-featured, Postman-like API testing workspace built with **React 19, TypeScript, Vite, Tailwind CSS, Monaco Editor**, and a **FastAPI + HTTPX + SQLAlchemy + SQLite** backend featuring **SSRF and DNS rebinding protection**...
 
 ## Purpose
 
